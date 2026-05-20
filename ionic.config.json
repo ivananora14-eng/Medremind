@@ -1,0 +1,7 @@
+{
+  "name": "medremind",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
